@@ -68,7 +68,7 @@ The production Docker image builds Angular first, copies the static bundle into 
 | Layer | Technology |
 | --- | --- |
 | Frontend | Angular 22, TypeScript 6, RxJS, SCSS, reactive forms, signals |
-| Backend | Java 21, Spring Boot 4.1, Spring Security, Spring Mail, Spring Web MVC, Bean Validation |
+| Backend | Java 25, Spring Boot 4.1, Spring Security, Spring Mail, Spring Web MVC, Bean Validation |
 | Data | Spring Data JPA, Hibernate, H2, PostgreSQL |
 | Quality | JUnit 6, MockMvc, Vitest, GitHub Actions |
 | Delivery | Docker, Render Blueprint, Neon Postgres |
@@ -77,7 +77,7 @@ The production Docker image builds Angular first, copies the static bundle into 
 
 ### Requirements
 
-- Java 21
+- Java 25
 - Node.js 24+
 
 Maven does not need to be installed; the repository includes Maven Wrapper.

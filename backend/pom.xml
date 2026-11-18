@@ -14,7 +14,7 @@
     <name>HelpHive API</name>
     <description>REST API for a community help exchange</description>
     <properties>
-        <java.version>21</java.version>
+        <java.version>25</java.version>
     </properties>
     <dependencies>
         <dependency>

@@ -5,7 +5,7 @@ RUN npm ci
 COPY frontend/ ./
 RUN npm run build
 
-FROM maven:3.9.11-eclipse-temurin-21-alpine AS backend-build
+FROM maven:3.9.11-eclipse-temurin-25-alpine AS backend-build
 WORKDIR /workspace/backend
 COPY backend/pom.xml ./
 RUN mvn -B dependency:go-offline
@@ -13,7 +13,7 @@ COPY backend/src ./src
 COPY --from=frontend-build /workspace/frontend/dist/frontend/browser/ ./src/main/resources/static/
 RUN mvn -B package -DskipTests
 
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 RUN addgroup -S spring && adduser -S spring -G spring
 USER spring:spring
 WORKDIR /app
